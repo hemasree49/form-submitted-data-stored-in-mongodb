@@ -1,0 +1,18 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Student Data Form</title>
+  </head>
+  <body>
+    <h2>Enter Study Data</h2>
+    <form action="/submit" method="POST">
+      Study Hours:
+      <input type="number" name="hours" step="0.1" /><br /><br />
+      Score:
+      <input type="number" name="score" /><br /><br />
+      <input type="submit" value="Submit" />
+    </form>
+    <br />
+    <a href="/train">Train Model</a>
+  </body>
+</html>
